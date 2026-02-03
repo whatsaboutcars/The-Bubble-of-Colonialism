@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colonizing Countries | The Bubble of Colonialism</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/fjl2lye.css">
+    <link rel="stylesheet" href="https://use.typekit.net/iyd1qds.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+  <style>
+    @keyframes toggleSqueeze {
+      0% { transform: scaleX(1); }
+      50% { transform: scaleX(0.85); }
+      100% { transform: scaleX(1); }
+    }
+    
+    /* Custom cursor style for scrollbar interaction */
+    body.scrollbar-dragging {
+      cursor: grabbing;
+    }
+  </style>
+</head>
+<body data-page="colonizers"> <!-- ho dovuto fare così perchè se no dava probelmi con il fatto che a PAESI COLONIZZATORI
+    non è legata nessuna pagina -->
+      <div id="header">
+    <nav class="navbar">
+    <ul>
+        <li id="first" ><a href="index.html#time_view" class="list1" id="nav-home">HOME</a></li>
+        <li class="dropdown">
+                <a href="#" class="list1" id="nav-colonizers">COLONIZING COUNTRIES</a>
+
+                <ul class="dropdown-menu">
+                  <li><a href="inghilterra.html?colonizer=britain">Britain</a></li>
+                  <li><a href="inghilterra.html?colonizer=france">France</a></li>
+                  <li><a href="inghilterra.html?colonizer=spain">Spain</a></li>
+                  <li><a href="inghilterra.html?colonizer=portugal">Portugal</a></li>
+                  <li><a href="inghilterra.html?colonizer=germany">Germany</a></li>
+                  <li><a href="inghilterra.html?colonizer=belgium">Belgium</a></li>
+                  <li><a href="inghilterra.html?colonizer=netherlands">Netherlands</a></li>
+                  <li ><a id="drpdwn" href="inghilterra.html?colonizer=italy">Italy</a></li>
+                </ul>
+            </li>
+        <li ><a href="dati-metodologia.html" class="list1">DATA AND METHODOLOGY</a></li>
+        <li id="last" ><a href="the_team.html" class="list1">THE TEAM</a></li>
+    </ul>
+</nav>
+    </div>
+
+
+  <!-- Canvas container -->
+  <div id="canvas-container"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+  <script>
+    function toggleMenu() {
+      // Funzione per aprire/chiudere il menu hamburger
+      alert('Menu hamburger clicked! Implementa qui il tuo menu.');
+    }
+  </script>
+  <script src="inghilterra.js"></script>
+
+  <script>
+      document.addEventListener("DOMContentLoaded", () => {
+
+        const page = document.body.dataset.page;
+
+        // Rimuove eventuali active
+        document.querySelectorAll(".navbar a").forEach(a => a.classList.remove("active"));
+
+        if (page === "home") {
+          document.getElementById("nav-home").classList.add("active");
+        }
+
+        if (page === "colonizers") {
+          document.getElementById("nav-colonizers").classList.add("active");
+        }
+
+      });
+</script>
+
+
+</body>
+</html>

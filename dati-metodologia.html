@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data and Methodology | The Bubble of Colonialism</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://use.typekit.net/fjl2lye.css">
+  <link rel="stylesheet" href="https://use.typekit.net/iyd1qds.css">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+
+  <!-- p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+
+
+</head>
+
+<body data-page="data-page">
+  <div id="header">
+    <nav class="navbar">
+      <ul>
+        <li id="first"><a href="index.html#time_view" class="list1" id="nav-home">HOME</a></li>
+        <li class="dropdown">
+          <a href="#" class="list1" id="nav-colonizers"> COLONIZING COUNTRIES</a>
+
+          <ul class="dropdown-menu">
+            <li><a href="inghilterra.html?colonizer=britain">Britain</a></li>
+            <li><a href="inghilterra.html?colonizer=france">France</a></li>
+            <li><a href="inghilterra.html?colonizer=spain">Spain</a></li>
+            <li><a href="inghilterra.html?colonizer=portugal">Portugal</a></li>
+            <li><a href="inghilterra.html?colonizer=germany">Germany</a></li>
+            <li><a href="inghilterra.html?colonizer=belgium">Belgium</a></li>
+            <li><a href="inghilterra.html?colonizer=netherlands">Netherlands</a></li>
+            <li><a id="drpdwn" href="inghilterra.html?colonizer=italy">Italy</a></li>
+          </ul>
+        </li>
+        <li><a href="dati-metodologia.html" class="list1 active" id="nav-data">DATA AND METHODOLOGY</a></li>
+        <li id="last"><a href="the_team.html" class="list1">THE TEAM</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Sfondo -->
+  <div id="dati_sfondo">
+
+
+    <main class="data-methodology">
+      <h1 style="visibility: hidden; margin-bottom: 3vh;">Data and Methodology</h1>
+
+      <section id="data-page-link" class="circle-section left fade-in">
+        <p>
+  The dataset used in this project is the 
+  <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/T9SDEW" target="_blank">
+    <strong><u>Colonial Dates Dataset (COLDAT)</u></strong>
+  </a>, which records the extent and duration of European colonial empires. 
+        It provides standardized start and end years of colonization for all independent countries and their former colonies, 
+        enabling accurate comparisons across regions and periods.
+        </p>
+      </section>
+
+      <section class="circle-section right fade-in">
+        <p>
+          The eight colonial powers included are 
+          <b>Belgium, Britain, France, Germany, Italy, the Netherlands, Portugal</b>, and <b>Spain</b>. 
+          For each country, the dataset indicates the colonizing power, the years of control, and the duration of colonization. 
+          Different calculation methods, such as the last recorded date versus the average of multiple sources, 
+          are noted and guided our choices for the visualizations.
+        </p>
+      </section>
+
+      <section class="circle-section left fade-in">
+        <p>
+          These data enable a systematic analysis of the expansion and decline of colonialism. 
+          By examining how long a country remained colonized, by which power, and in which historical period, 
+          it is possible to identify <b>temporal trends</b> and patterns of imperial dominance while highlighting 
+          the diverse experiences of individual countries.
+        </p>
+      </section>
+
+      <section class="circle-section right fade-in">
+        <p>
+          To prepare the data for visualization, we carefully analyzed every record, organizing 
+          it with pivot tables to detect patterns and ensure accuracy. 
+          This preparation allowed us to transform historical data into 
+          <b>interactive visualizations</b> that are clear, detailed, and faithful to the dataset.
+        </p>
+      </section>
+
+      <section class="circle-section left fade-in">
+        <p>
+          Our approach emphasizes clarity without oversimplification. 
+          Each visualization represents both the <b>temporal and spatial</b> dimensions of colonialism, 
+          reflecting differences between colonizing powers and variations in colonial duration. 
+          This method combines rigorous data analysis with effective visual design to support exploration 
+          and understanding of a complex global phenomenon.
+        </p>
+      </section>
+
+      <section class="circle-section right fade-in">
+        <p>
+          In the detail view, users can access a direct link to the <b>Wikipedia page on each country’s colonial history</b>. 
+          This feature aims to give <b>visibility and recognition</b> to colonized nations, 
+          highlighting their experiences and significance, and challenging the traditional focus on the colonizing powers.
+        </p>
+      </section>
+
+      <section id="data-page-link" class="circle-section left fade-in">
+        <p>
+          For historical accuracy, all paragraphs providing context on colonial history and overviews of the colonial powers 
+          are based solely on the <a href="https://www.britannica.com" target="_blank">
+    <strong><u>Encyclopedia Britannica</u></strong> </a>. 
+          This ensures that the information presented is reliable, consistent, and grounded in authoritative sources.
+        </p>
+      </section>
+
+    </main>
+  </div>
+  <footer>
+    <!-- Header -->
+    <div class="footer-header">
+      <h1 class="course-title">Computer Graphics Studio for Information Design</h1>
+      <p class="course-info">A.Y. 2025/2026 • Bachelor's Degree in Communication Design</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="footer-content">
+      <!-- Project -->
+      <div class="footer-section">
+        <h3>Project by</h3>
+        <ul>
+          <li>Simone Busato</li>
+          <li>Martina De Boni</li>
+          <li>Nina De Michele</li>
+          <li>Filippo Carlo Esposito</li>
+          <li>Silvia Nicosia</li>
+          <li>Carla Maria Parisi</li>
+          <li>Matilde Pinarello</li>
+        </ul>
+        <p id="creative-commons"><a href="https://lcg-infodesign.github.io/2025-group-project-gruppo_07/">The Bubble of
+            Colonialism</a> ©️ 2026 by <a
+            href="https://lcg-infodesign.github.io/2025-group-project-gruppo_07/the_team.html">Simone Busato, Martina De
+            Boni, Nina De Michele, Filippo Carlo Esposito, Silvia Nicosia, Carla Maria Parisi, Matilde Pinarello </a> is
+          licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
+      </div>
+
+      <!-- Faculty -->
+      <div class="footer-section">
+        <h3>Faculty</h3>
+        <ul>
+          <li>Michele Mauri</li>
+          <li>Davide Conficconi</li>
+        </ul>
+        <h3 style="margin-top: 24px;">Teaching Assistants</h3>
+        <ul>
+          <li>Alessandra Facchin</li>
+          <li>Alessandro Nazzari</li>
+        </ul>
+      </div>
+
+      <!-- LOGOS (ora terza colonna) -->
+      <div class="footer-logos">
+        <div class="logo-placeholder" id="poli"><img src="./assets/logopoli.png"></div>
+        <div class="logo-placeholder"><img src="./assets/logodensity.png"></div>
+        <div class="logo-placeholder"><img src="./assets/logoNECST.png"></div>
+      </div>
+    </div>
+    <div id="sketch"></div> <!-- anchor per lo sketch, spostato prima del footer -->
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>© 2025 Computer Graphics Studio for Information Design. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="dati-metodologia.js"></script>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.3 });
+
+    document.querySelectorAll('.fade-in').forEach(section => observer.observe(section));
+
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const page = document.body.dataset.page;
+
+      if (page === "data-page") {
+        const link = document.getElementById("nav-data");
+        if (link) link.classList.add("active");
+      }
+    });
+  </script>
+</body>
+
+</html>
